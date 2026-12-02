@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<!--
+  FILE 1 of 4: index.html  -> the CONTENT (text, sections, links)
+  Other files in this folder:
+    style.css  -> the LOOK (colours, spacing)
+    script.js  -> the dark/light button
+    resume.png -> the picture of your resume shown on the page
+  Lines like this one are comments. Visitors never see them.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <title>Pranav Kasnale | SOC Analyst & Junior Penetration Tester</title>
+  <meta name="description" content="Portfolio of Pranav Kasnale, Computer Science graduate preparing for SOC Analyst and Junior Penetration Tester roles.">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ============ SEO SECTION (helps Google and social apps understand your site) ============ -->
+  <!-- IMPORTANT: if you buy a domain, replace https://pranavk8811.github.io/ with your new address everywhere in this file,
+       in robots.txt and in sitemap.xml. -->
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Pranav Kasnale">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="canonical" href="https://pranavk8811.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Preview card when your link is shared on LinkedIn, WhatsApp, Facebook (Open Graph) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pranav Kasnale | SOC Analyst &amp; Junior Penetration Tester">
+  <meta property="og:description" content="Cybersecurity portfolio of Pranav Kasnale: skills, projects and resume.">
+  <meta property="og:url" content="https://pranavk8811.github.io/">
+  <meta property="og:image" content="https://pranavk8811.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <!-- Same preview for X (Twitter) -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pranav Kasnale | SOC Analyst &amp; Junior Penetration Tester">
+  <meta name="twitter:description" content="Cybersecurity portfolio of Pranav Kasnale: skills, projects and resume.">
+  <meta name="twitter:image" content="https://pranavk8811.github.io/og-image.png">
+
+  <!-- Structured data: tells Google who you are in a format it reads directly -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Pranav Kasnale",
+    "url": "https://pranavk8811.github.io/",
+    "jobTitle": "Aspiring SOC Analyst and Junior Penetration Tester",
+    "email": "mailto:pranavkasnale95@gmail.com",
+    "alumniOf": "M.S. Bidve Engineering College",
+    "knowsAbout": ["Cybersecurity", "Security Operations", "Penetration Testing", "Networking", "Linux", "Python"],
+    "sameAs": ["https://linkedin.com/in/pranav-kasnale-217114335", "https://github.com/Pranavk8811"]
+  }
+  </script>
+</head>
+<body>
+<!-- Skip link: lets keyboard and screen-reader users jump straight to the content -->
+<a class="skip" href="#top">Skip to content</a>
+
+<!-- ============ TOP MENU (stays at the top while you scroll) ============ -->
+<header>
+  <div class="wrap">
+    <nav>
+      <!-- Shield logo. Clicking it goes back to the top. -->
+      <a class="brand" href="#top" aria-label="Home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 4.5 5.5v5.7c0 4.6 3.1 8.4 7.5 10.3 4.4-1.9 7.5-5.7 7.5-10.3V5.5L12 2.5Z"/><rect x="9" y="10.5" width="6" height="5" rx="1"/><path d="M10.2 10.5V9a1.8 1.8 0 0 1 3.6 0v1.5"/></svg>
+      </a>
+      <!-- Menu links. href="#about" means "jump to the section with id=about" -->
+      <div class="links">
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#certificates">Certificates &amp; Badges</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="tbtn" id="theme" type="button">Light mode</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+  <!-- ============ FIRST PAGE ============ -->
+  <div class="hero">
+    <div class="label">Hi, my name is</div>
+    <h1>Pranav Kasnale</h1>
+    <p class="tag">SOC Analyst &amp; Junior Penetration Tester portfolio</p>
+
+    <!-- Terminal box. Each <br> is a new line. Edit the words if you like. -->
+    <div class="term" aria-hidden="true">
+      <div class="tbar"><i></i><i></i><i></i></div>
+      <div class="tbody">
+        <span class="p">$</span> whoami<br>
+        pranav-kasnale<br>
+        <span class="p">$</span> cat focus.txt<br>
+        <span class="k">role_1:</span> SOC Analyst<br>
+        <span class="k">role_2:</span> Junior Pentester<br>
+        <span class="p">$</span> status<br>
+        <span class="ok">● ready_to_learn, ready_to_work</span><br>
+        <span class="p">$</span> <span class="cur"></span>
+      </div>
+    </div>
+
+    <!-- LinkedIn and email icons -->
+    <div class="icons">
+      <a href="https://linkedin.com/in/pranav-kasnale-217114335" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11.5H3V9.75Zm6.5 0h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.85h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29h-4V9.75Z"/></svg>
+      </a>
+      <a href="mailto:pranavkasnale95@gmail.com" aria-label="Email">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT ME (with education) ============ -->
+  <section id="about">
+    <div class="sh"><div class="l">About Me</div><h2>Learning to defend and to test</h2></div>
+    <div class="narrow">
+      <div class="card">
+        <h3>A computer science graduate with a focus on cybersecurity</h3>
+        <!-- EDIT: write about yourself here -->
+        <p>I'm preparing for a career as a SOC Analyst and Junior Penetration Tester. I want to understand how systems are attacked so I can help detect and stop those attacks.</p>
+        <p>I learn by doing: working in Linux, using tools like Kali and Burp Suite, and building projects that turn theory into practice.</p>
+      </div>
+
+      <h3 class="subh">Education</h3>
+      <div class="erow"><div class="d">Aug 2020 – Dec 2024</div><div><h4>B.E. in Computer Science</h4><p>M.S. Bidve Engineering College, Latur</p></div><div class="d">CGPA 7.2</div></div>
+      <div class="erow"><div class="d">Jun 2018 – Mar 2020</div><div><h4>Intermediate (Science)</h4><p>Mahatma Gandhi Mahavidyalaya, Ahmedpur</p></div><div class="d">65%</div></div>
+      <div class="erow"><div class="d">Jun 2012 – Mar 2018</div><div><h4>Matriculation (Science)</h4><p>Christ International School</p></div><div class="d">Grade A2</div></div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <!-- To add a skill: copy one <span>Name</span> and change the name. -->
+  <section id="skills">
+    <div class="sh"><div class="l">Skills</div><h2>Tools and technologies I use</h2></div>
+    <div class="grid">
+      <div class="card"><h3>Languages</h3><div class="tags"><span>Python</span><span>Bash</span><span>Java</span><span>HTML</span><span>CSS</span></div></div>
+      <div class="card"><h3>Networking</h3><div class="tags"><span>TCP/IP</span><span>DNS</span><span>DHCP</span><span>Subnetting</span><span>NAT</span><span>Firewalls</span><span>VPNs</span></div></div>
+      <div class="card"><h3>Security Tools</h3><div class="tags"><span>Kali Linux</span><span>Burp Suite</span></div></div>
+      <div class="card"><h3>Operating Systems</h3><div class="tags"><span>Linux (Ubuntu)</span><span>Kali Linux</span><span>Windows</span></div></div>
+      <div class="card"><h3>Soft Skills</h3><div class="tags"><span>Problem-Solving</span><span>Time Management</span><span>Adaptability</span></div></div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS: 4 slots ============ -->
+  <!--
+    HOW TO FILL A PROJECT (each <article> below is one project):
+    1. Change the title and the paragraph.
+    2. Change the tags (<span>Python</span>).
+    3. Put your GitHub link in the first button's href="...".
+    4. Screenshot: save the image in this folder, then replace the whole
+       <div class="thumb">...</div> line with:
+       <img class="thumb" src="your-image.png" alt="Project screenshot">
+    5. Delete the "soon" class if you want to remove the dashed border.
+  -->
+  <section id="projects">
+    <div class="sh"><div class="l">Projects</div><h2>Hands-on work</h2></div>
+    <div class="pgrid">
+
+      <!-- PROJECT 1 (your LinkedIn project: fill this one first) -->
+      <article class="card proj">
+        <div class="thumb">screenshot</div>
+        <h3>Project 01 title</h3>
+        <p>Write 2 to 3 lines: what the project does, the problem it solves and what you learned.</p>
+        <div class="tags"><span>Python</span><span>Security</span></div>
+        <div class="btns">
+          <a class="btn main" href="https://github.com/Pranavk8811" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn" href="https://www.linkedin.com/feed/update/urn:li:activity:7374411877679902721/" target="_blank" rel="noopener">LinkedIn post ↗</a>
+        </div>
+      </article>
+
+      <!-- PROJECT 2 -->
+      <article class="card proj soon">
+        <div class="thumb">screenshot</div>
+        <h3>Project 02 title</h3>
+        <p>Details coming soon.</p>
+        <div class="tags"><span>Tag</span></div>
+        <div class="btns"><a class="btn main" href="https://github.com/Pranavk8811" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+
+      <!-- PROJECT 3 -->
+      <article class="card proj soon">
+        <div class="thumb">screenshot</div>
+        <h3>Project 03 title</h3>
+        <p>Details coming soon.</p>
+        <div class="tags"><span>Tag</span></div>
+        <div class="btns"><a class="btn main" href="https://github.com/Pranavk8811" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+
+      <!-- PROJECT 4 -->
+      <article class="card proj soon">
+        <div class="thumb">screenshot</div>
+        <h3>Project 04 title</h3>
+        <p>Details coming soon.</p>
+        <div class="tags"><span>Tag</span></div>
+        <div class="btns"><a class="btn main" href="https://github.com/Pranavk8811" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ RESUME (shown directly on the page) ============ -->
+  <!-- This shows the picture resume.png. To update your resume, replace that
+       file in this folder with a new picture and keep the same name. -->
+  <section id="resume">
+    <div class="sh"><div class="l">Resume</div><h2>My resume</h2></div>
+    <div class="paper"><img src="resume.png" width="1105" height="1430" loading="lazy" alt="Resume of Pranav Kasnale, aspiring SOC Analyst and Junior Penetration Tester: education, skills, projects and certifications"></div>
+    <!-- Link to open the resume picture full size -->
+    <p class="center rlink"><a href="resume.png" target="_blank" rel="noopener">Open resume full size ↗</a></p>
+  </section>
+
+  <!-- ============ CERTIFICATES & BADGES ============ -->
+  <!-- Replace a <div class="cert"> with <img class="cert" src="file.png" alt="Name"> when you have a certificate image. -->
+  <section id="certificates">
+    <div class="sh"><div class="l">Certificates &amp; Badges</div><h2>Learning milestones</h2></div>
+    <div class="cgrid">
+      <div class="cert">certificate</div>
+      <div class="cert">certificate</div>
+      <div class="cert">certificate</div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact">
+    <div class="sh"><div class="l">Contact</div><h2>Let's get in touch</h2></div>
+    <p class="center">Open to SOC Analyst and Junior Pentester roles.</p>
+    <a class="mail" href="mailto:pranavkasnale95@gmail.com"><span>pranavkasnale95@gmail.com</span></a>
+    <div class="icons">
+      <a href="https://linkedin.com/in/pranav-kasnale-217114335" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11.5H3V9.75Zm6.5 0h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.85h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29h-4V9.75Z"/></svg>
+      </a>
+      <a href="https://github.com/Pranavk8811" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">© <span id="yr">2026</span> Pranav Kasnale</div>
+</footer>
+
+<!-- Connects script.js. Keep at the very bottom. -->
+<script src="script.js"></script>
+</body>
+</html>
